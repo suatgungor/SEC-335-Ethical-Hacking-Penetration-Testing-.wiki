@@ -9,3 +9,6 @@ While doing this passive reconnaissance I learned about a site that gives me any
 We also made a document outlining what ethical hacking should look like and some simple rules to fallow while pen testing
 
 https://docs.google.com/document/d/1igs7IVaWzil845rNC0UonTEVtwmbM6TeYGbhYSW6vyw/edit?usp=sharing
+
+
+Setup Google Remote Desktop Access from my kali machine to my personal device
