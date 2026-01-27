@@ -1,0 +1,1 @@
+This lab went well overall just looked at old scripts to make my scripts look better and more organized and had some trouble remembering how to setup GitHub but other than that everything went well if stuck always OSINT.
