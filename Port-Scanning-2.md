@@ -5,7 +5,7 @@
 
 ## Basic Host Discovery
 ```
-sudo nmap 10.0.17.59
+sudo nmap x.x.x.x
 ```
 
 - Determines if host is up
@@ -15,8 +15,8 @@ sudo nmap 10.0.17.59
 
 ## Port Scanning (Specific Ports)
 ```
-sudo nmap -p 9999 10.0.17.59
-sudo nmap -p 3389 10.0.17.59
+sudo nmap -p 9999 x.x.x.x
+sudo nmap -p 3389 x.x.x.x
 ```
 
 - `-p <ports>` selects a specific port or comma-separated list
@@ -29,7 +29,7 @@ Examples used:
 
 ## Port Range Scanning
 ```
-sudo nmap -p 1-6000 10.0.17.59
+sudo nmap -p 1-6000 x.x.x.x
 ```
 
 - Scans all ports from 1 to 6000
@@ -39,7 +39,7 @@ sudo nmap -p 1-6000 10.0.17.59
 
 ## Version Detection
 ```
-sudo nmap -sV -p 3389 10.0.17.59
+sudo nmap -sV -p 3389 x.x.x.x
 ```
 
 - `-sV` identifies service + version
@@ -53,7 +53,7 @@ Example Output:
 
 ## Aggressive Service + OS Detection
 ```
-sudo nmap -A -p 3389 10.0.17.59
+sudo nmap -A -p 3389 x.x.x.x
 ```
 
 `-A` includes:
@@ -72,7 +72,7 @@ Note: OS detection is often inaccurate (which matched instructor notes)
 
 ## Scanning Multiple Ports (Comma Separated)
 ```
-sudo nmap -sV -p 135,139,445,3389 10.0.17.59
+sudo nmap -sV -p x,x,x,x x.x.x.x
 ```
 
 Ports:
@@ -85,7 +85,7 @@ Ports:
 
 ## Aggressive Scan Against Selected Ports
 ```
-sudo nmap -A -p 135,139,445,3389 10.0.17.59
+sudo nmap -A -p x,x,x,x x.x.x.x
 ```
 
 Outputs included:
@@ -137,20 +137,6 @@ Example:
 - `-A` gives a lot but is slower + noisy
 - OS detection rarely accurate in lab environments
 - Port ranges help discover unexpected services
-
----
-
-## Commands Used in Lab (Quick Copy)
-```
-sudo nmap 10.0.17.59
-sudo nmap -p 9999 10.0.17.59
-sudo nmap -p 3389 10.0.17.59
-sudo nmap -sV -p 3389 10.0.17.59
-sudo nmap -A -p 3389 10.0.17.59
-sudo nmap -p 1-6000 10.0.17.59
-sudo nmap -sV -p 135,139,445,3389 10.0.17.59
-sudo nmap -A -p 135,139,445,3389 10.0.17.59
-```
 
 ---
 
