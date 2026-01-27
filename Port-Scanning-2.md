@@ -95,25 +95,6 @@ Outputs included:
 - SSL certificate info
 - Traceroute
 
----
-
-## Scripts Observed in Lab
-
-Scripts seen automatically during `-A` scans:
-
-- `rdp-ntlm-info`
-- `smb2-time`
-- `smb2-security-mode`
-- `nbstat`
-
-These provided:
-- OS product version
-- SMB signing status
-- Domain / hostname info
-- Certificate CN + validity timestamps
-
----
-
 ## Filtered vs Open vs Closed
 
 Terms seen in lab:
@@ -126,19 +107,6 @@ Example:
 9999/tcp filtered abyss
 3389/tcp open ms-wbt-server
 ```
-
----
-
-## Key Takeaways from Lab 2
-
-- Windows ICMP behavior differs (incoming allowed, outgoing blocked from Kali)
-- ARP reveals hosts even without ping
-- SMB & RDP expose useful network metadata
-- `-A` gives a lot but is slower + noisy
-- OS detection rarely accurate in lab environments
-- Port ranges help discover unexpected services
-
----
 
 ## Useful Flags Summary
 
