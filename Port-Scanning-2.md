@@ -1,6 +1,5 @@
 # Nmap Usage & Flags – Reference Page
 
-This page collects Nmap flags, commands, and techniques used in Lab 2.1 and Lab 2.2 for scanning, service identification, OS detection, and RDP testing.
 
 ---
 
