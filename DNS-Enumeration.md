@@ -25,7 +25,7 @@ The script just does a reverse lookup on a /24 network by using nslookup and sho
 ---
 
 ## Nmap DNS Discovery
-I also worked with nmap to identify DNS servers on the network.
+I also worked with nmap to identify DNS servers on the network, find out the hostnames of IP addresses without scanning the hosts, and also performed a dns zone transfer on a misoncfigured DNS server (zonetransfer.me).
 
 **Command used:**
 ```bash
