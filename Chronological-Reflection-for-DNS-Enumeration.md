@@ -1,0 +1,1 @@
+I think one of the most important things I learned in this lab was understanding the risk behind DNS zone transfers, this zone transfer reviled hostnames, ip addresses, and the internal structure of the domain.
