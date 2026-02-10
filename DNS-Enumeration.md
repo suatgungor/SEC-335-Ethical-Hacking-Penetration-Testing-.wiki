@@ -30,4 +30,8 @@ I also worked with nmap to identify DNS servers on the network.
 **Command used:**
 ```bash
 nmap -n -Pn -p 53 --open 10.0.5.0/24 -oG dns-servers2.txt
+
+nmap -sL --dns-servers 10.0.5.22 10.0.5.0/24
+
+dig axfr @nsztm1.digi.ninja zonetransfer.me > zt.txt
 ```
