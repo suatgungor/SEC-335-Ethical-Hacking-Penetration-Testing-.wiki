@@ -152,4 +152,6 @@ For this specific lab, **Hydra was sufficient** and was the main tool used for b
   - Reused the same or similar credentials for **SSH Hydra** attacks using `first.lastname` usernames.
   - Validated every success by logging in via browser (HTTP) or `ssh` (SSH).
 
+---
 
+# This Wiki was formatted and revised using AI original work is labeled "Lab 5.1: Password‐Guessing(me)"
